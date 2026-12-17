@@ -2,7 +2,7 @@
 # Minimal image containing only the review-bot binary. To use it on a
 # self-hosted runner, copy the binary into your runner image (see
 # deploy/arc/runner.Dockerfile).
-FROM --platform=$BUILDPLATFORM golang:1.27.4 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5 AS build
 ARG TARGETOS TARGETARCH VERSION=dev
 WORKDIR /src
 COPY go.mod ./
